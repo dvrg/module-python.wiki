@@ -1,0 +1,1 @@
+Ini merupakan projek terbuka untuk pengembangan modul pembelajaran Python pada Unit Kegiatan Mahasiswa AMIKOM COMPUTER CLUB (AMCC)
